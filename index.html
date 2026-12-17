@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alva Sorrisos · Clínica Odontológica em Uberaba · Centro e Boa Vista</title>
+<meta name="description" content="Alva Sorrisos, clínica odontológica em Uberaba com unidades no Centro e no Boa Vista. Implantes, aparelhos e alinhadores, clareamento, canal, próteses, odontopediatria e harmonização. Agende pelo WhatsApp ou online.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Alva Sorrisos · Clínica Odontológica em Uberaba">
+<meta property="og:description" content="Tudo o que o seu sorriso precisa em um só lugar. Unidades Centro e Boa Vista.">
+<meta property="og:image" content="fotos/logo-avatar.webp">
+<meta name="theme-color" content="#081633">
+<link rel="icon" href="fotos/logo-avatar.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Alva Sorrisos","image":"fotos/logo-avatar.webp","telephone":"+55 34 3321-4001","address":{"@type":"PostalAddress","streetAddress":"R. São Benedito, 39","addressLocality":"Uberaba","addressRegion":"MG","postalCode":"38022-100","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"377"},"sameAs":["https://www.instagram.com/alvasorrisos/"]}
+</script>
+<style>
+:root{
+  --bg:#081633;--bg2:#0b1d42;--surface:#10224b;--line:rgba(255,255,255,.11);
+  --or:#f5871f;--or2:#ffa54d;--or3:#ffd2a6;--navy:#081633;
+  --text:#f3f6fc;--muted:#aab6cf;--wa:#25D366;--cream:#fbf6f0;--ink:#13203f;
+  --head:'Poppins',system-ui,sans-serif;--sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden;max-width:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a[href^="tel:"]{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--or);color:#000;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--or2);outline-offset:3px;border-radius:6px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or2);font-weight:600}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--or);border-radius:2px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.4vw,3.1rem);margin:.45em 0 .5em}
+h1 em,h2 em{font-style:normal;color:var(--or)}
+.lead{color:var(--muted);max-width:60ch;font-size:1.08rem}
+section{padding:clamp(76px,10vw,124px) 0;position:relative}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:1rem;transition:transform .25s var(--ease),box-shadow .25s,background .25s,border-color .25s;touch-action:manipulation}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:0 0 20px}
+.btn-wa{background:var(--wa);color:#04210f;box-shadow:0 12px 30px -10px rgba(37,211,102,.55)}
+.btn-or{background:linear-gradient(135deg,var(--or2),var(--or));color:#2a1300;box-shadow:0 12px 30px -10px rgba(245,135,31,.6)}
+.btn-ghost{border:1px solid rgba(255,255,255,.22);color:var(--text);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{border-color:var(--or2)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(8,22,51,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand img{height:44px;width:auto}
+.menu{display:flex;gap:30px;font-size:.95rem;color:var(--muted)}
+.menu a:hover{color:var(--text)}
+.nav .btn{min-height:46px;padding:0 20px;font-size:.93rem}
+@media(max-width:1000px){.menu{display:none}}
+@media(max-width:480px){.nav .btn span{display:none}.nav .btn{padding:0 14px}.brand img{height:38px}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 78% 42%,rgba(245,135,31,.22),transparent 70%),radial-gradient(45% 55% at 5% 95%,rgba(36,80,180,.45),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.6rem,6vw,4.7rem);margin:.4em 0 .38em}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.trust{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:38px;color:var(--muted);font-size:.95rem}
+.trust div{display:flex;align-items:center;gap:8px}
+.trust b{color:var(--text);font-weight:600}
+.stars{color:#fbbc05;letter-spacing:2px}
+.portrait{position:relative;justify-self:end;width:min(460px,100%)}
+.portrait .frame{border-radius:240px 240px 30px 30px;overflow:hidden;border:1px solid rgba(245,135,31,.35);box-shadow:0 40px 90px -30px rgba(0,0,0,.85);aspect-ratio:4/5;background:#0b1d42}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;will-change:transform}
+.portrait .ring{position:absolute;inset:-14px;border-radius:254px 254px 40px 40px;border:1px dashed rgba(245,135,31,.4);pointer-events:none}
+.badge{position:absolute;background:rgba(10,26,60,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.7)}
+.badge b{font-family:var(--head);font-size:1.6rem;color:var(--or);line-height:1}
+.badge span{font-size:.84rem;color:var(--muted);line-height:1.3}
+.badge.b1{left:-34px;bottom:52px}
+.badge.b2{right:-22px;top:64px}
+@media(max-width:1180px){.badge.b2{right:-6px}}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .portrait{justify-self:center;order:-1;width:min(330px,82%)}
+  .badge.b1{left:-14px;bottom:24px}.badge.b2{right:-14px;top:40px}
+}
+
+/* faixa */
+.strip{border-block:1px solid var(--line);background:var(--bg2);padding:20px 0;overflow:hidden}
+.marq{display:flex;gap:42px;width:max-content;animation:marq 32s linear infinite;font-family:var(--head);font-weight:600;font-size:1.02rem;color:var(--or3);white-space:nowrap}
+.marq span{display:inline-flex;align-items:center;gap:42px}
+.marq span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--or)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* tratamentos */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--surface),rgba(16,34,75,.55));border:1px solid var(--line);border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;text-align:left;transition:transform .35s var(--ease),border-color .35s}
+.card:hover{transform:translateY(-4px);border-color:rgba(245,135,31,.5)}
+.card .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(245,135,31,.14);color:var(--or2);margin-bottom:20px}
+.card .ic svg{width:27px;height:27px}
+.card h3{font-size:1.32rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.98rem;flex:1}
+.card .go{margin-top:22px;display:inline-flex;align-items:center;gap:8px;color:var(--or2);font-weight:600;min-height:44px}
+.card .go svg{width:18px;height:18px;transition:transform .25s}
+.card:hover .go svg{transform:translateX(4px)}
+.card.destaque{background:linear-gradient(150deg,#c2560a,#6e2a04 85%);border-color:rgba(255,165,77,.55)}
+.card.destaque .ic{background:rgba(255,255,255,.16);color:#fff}
+.card.destaque p{color:#ffe0c2}
+.card.destaque .go{color:#fff}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+@media(max-width:900px){.sobre .wrap{grid-template-columns:1fr;gap:56px}}
+.pics{position:relative;padding-bottom:40px}
+.pics img{border-radius:26px;border:1px solid var(--line);width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 0}
+.pics img.mini{position:absolute;width:46%;right:-18px;bottom:0;aspect-ratio:4/5;object-position:50% 50%;box-shadow:0 30px 60px -20px rgba(0,0,0,.85);border:4px solid var(--bg)}
+@media(max-width:900px){.pics img.mini{right:-6px}}
+.pilares{list-style:none;margin-top:30px;display:grid;gap:16px}
+.pilares li{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+.pilares li svg{flex:0 0 26px;width:26px;height:26px;color:var(--or);margin-top:2px}
+.pilares li b{display:block;color:var(--text);font-family:var(--head);font-weight:600}
+.pilares li span{color:var(--muted);font-size:.96rem}
+
+/* números */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:60px}
+@media(max-width:800px){.nums{grid-template-columns:repeat(2,1fr)}}
+.num{border-top:2px solid var(--or);padding-top:18px}
+.num b{display:block;font-family:var(--head);font-size:clamp(2rem,4vw,2.8rem);line-height:1;color:var(--text)}
+.num span{color:var(--muted);font-size:.95rem}
+
+/* avaliações (seção clara) */
+.avals{background:var(--cream);color:var(--ink)}
+.avals .eyebrow{color:#c2560a}
+.avals h2 em{color:#d66a0c}
+.avals .lead{color:#4b5a78}
+.score{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
+.score .big{font-family:var(--head);font-size:4rem;font-weight:800;line-height:1;color:var(--ink)}
+.score .stars{font-size:1.5rem}
+.score small{display:block;color:#4b5a78}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+@media(max-width:900px){.revs{grid-template-columns:1fr}}
+.rev{border:1px solid #eadfd2;border-radius:24px;padding:28px;background:#fff;box-shadow:0 20px 40px -30px rgba(19,32,63,.35);display:flex;flex-direction:column}
+.rev .stars{font-size:1.05rem}
+.rev p{font-size:1.12rem;line-height:1.5;margin:14px 0 18px;flex:1;color:var(--ink)}
+.rev .who{display:flex;align-items:center;gap:12px}
+.rev .who i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--or2),var(--or))}
+.rev .who b{display:block;font-weight:600;font-size:.98rem}
+.rev .who small{color:#6b7896}
+.gbtn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;transition:transform .25s}
+.gbtn:hover{transform:translateY(-2px)}
+.gbtn svg{width:22px;height:22px}
+.revs-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.revs-cta .btn-ghost{border-color:#d9cbbb;color:var(--ink);background:transparent}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+@media(max-width:900px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}.reel{flex:0 0 46%;scroll-snap-align:start}}
+@media(max-width:520px){.reel{flex-basis:62%}}
+.reel{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;border:1px solid var(--line);background:#000}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.reel:hover img{transform:scale(1.05)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.65))}
+.reel .play{position:absolute;inset:0;display:grid;place-items:center;z-index:1}
+.reel .play span{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;border:1px solid rgba(255,255,255,.35)}
+.reel .play svg{width:22px;height:22px;margin-left:3px;color:#fff}
+.ig-btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;color:#fff;font-weight:600;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);margin-top:34px;transition:transform .25s}
+.ig-btn:hover{transform:translateY(-2px)}
+.ig-btn svg{width:20px;height:20px}
+
+/* unidades */
+.unis{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px}
+@media(max-width:900px){.unis{grid-template-columns:1fr}}
+.uni{border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column}
+.uni .map{height:230px;background:#0b1d42}
+.uni .map iframe{width:100%;height:100%;border:0;filter:grayscale(.3) invert(.9) hue-rotate(180deg) contrast(.92)}
+.uni .bd{padding:26px;display:flex;flex-direction:column;gap:14px;flex:1}
+.uni h3{font-size:1.45rem}
+.uni .tag{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--or2)}
+.uni .row{display:flex;gap:12px;color:var(--muted)}
+.uni .row svg{flex:0 0 22px;width:22px;height:22px;color:var(--or2);margin-top:2px}
+.uni .row a:hover{color:var(--text)}
+.uni .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.uni .acts .btn{min-height:48px;padding:0 20px;font-size:.95rem}
+.rt{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+
+/* cta final */
+.final{text-align:center;background:radial-gradient(50% 60% at 50% 55%,rgba(245,135,31,.18),transparent 75%)}
+.final h2{max-width:18ch;margin-inline:auto}
+.final .lead{margin-inline:auto}
+.final .cta-row{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding:38px 0 110px;color:var(--muted);font-size:.88rem;text-align:center}
+footer img{height:40px;width:auto;margin:0 auto 16px}
+footer a{color:var(--or2)}
+footer p+p{margin-top:6px}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform .25s}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:31px;height:31px;color:#fff}
+
+/* escolha da unidade */
+.sheet{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(3,8,20,.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.sheet.open{display:flex}
+.sheet .box{width:min(460px,100%);background:#0f2149;border:1px solid rgba(245,135,31,.35);border-radius:26px;padding:28px 22px 18px;animation:sobe .35s var(--ease);box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+@keyframes sobe{from{transform:translateY(30px);opacity:0}}
+.sheet h3{text-align:center;font-size:1.25rem}
+.sheet p{color:var(--muted);text-align:center;font-size:.95rem;margin:6px 0 18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:78px;border-radius:18px;background:var(--wa);color:#04210f;font-weight:700;text-align:center;padding:8px;transition:transform .2s}
+.opt:hover{transform:translateY(-2px)}
+.opt small{font-weight:500;font-size:.8rem;opacity:.8}
+.sheet.online .opt{background:linear-gradient(135deg,var(--or2),var(--or));color:#2a1300}
+.sheet .x{display:block;margin:12px auto 0;color:var(--muted);font-size:.95rem;padding:10px 18px}
+@media(max-width:600px){.sheet{align-items:flex-end;padding:0}.sheet .box{border-radius:24px 24px 0 0;padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .marq{animation:none}
+  .card,.btn,.reel img,.fab,.ig-btn,.gbtn,.opt{transition:none}
+  .sheet .box{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.31-1.95 1.36-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.77-.36l.55.01c.18.01.41-.07.64.49.24.58.81 2.01.88 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48l-.43.5c-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.98 2.02 1.28 2.31 1.42.29.15.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M8 3c-3 0-5 2.5-5 6 0 3 1.5 4.5 2 7 .5 3 1 5 3 5s2-3 3-5c.5-1 1-1.5 1-1.5s.5.5 1 1.5c1 2 1 5 3 5s2.5-2 3-5c.5-2.5 2-4 2-7 0-3.5-2-6-5-6-2 0-3 1-4 1s-2-1-4-1z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 20s-7.5-4.6-9.3-9.2C1.5 7.6 3.6 4.5 6.9 4.5c2 0 3.4 1.1 5.1 3 1.7-1.9 3.1-3 5.1-3 3.3 0 5.4 3.1 4.2 6.3C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><circle cx="12" cy="12" r="2.2"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6zM8.8 12.2l2.2 2.2 4.3-4.6"/></symbol>
+  <symbol id="i-google" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="Alva Sorrisos, início"><img src="fotos/logo.png" width="440" height="175" alt="Alva Sorrisos"></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#tratamentos">Tratamentos</a><a href="#sobre">A clínica</a><a href="#avaliacoes">Avaliações</a><a href="#unidades">Unidades</a>
+    </nav>
+    <button class="btn btn-wa" type="button" data-pick="avaliação"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Agendar avaliação</span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="topo">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow rv">Clínica odontológica em Uberaba</span>
+        <h1 class="rv">Tudo o que o seu sorriso precisa, <em>em um só lugar.</em></h1>
+        <p class="lead rv">Do básico ao especializado: implantes, aparelhos, clareamento, canal e próteses com dentistas especialistas em cada área. Duas unidades, no Centro e no Boa Vista, pra ficar perto de você.</p>
+        <div class="cta-row rv">
+          <button class="btn btn-wa" type="button" data-pick="avaliação"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</button>
+          <button class="btn btn-ghost" type="button" data-online><svg aria-hidden="true"><use href="#i-cal"/></svg>Ver horários livres</button>
+        </div>
+        <div class="trust rv">
+          <div><span class="stars" aria-hidden="true">★★★★★</span><b>4,6</b> · 377 avaliações no Google</div>
+          <div><svg width="18" height="18" aria-hidden="true" style="color:var(--or2)"><use href="#i-pin"/></svg><b>2 unidades</b> em Uberaba</div>
+        </div>
+      </div>
+      <div class="portrait rv">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="frame"><img id="px" src="fotos/dra.webp" width="900" height="1600" alt="Dentista da Alva Sorrisos de jaleco branco em frente ao painel verde da clínica" fetchpriority="high"></div>
+        <div class="badge b1"><b>377</b><span>pacientes avaliaram<br>no Google</span></div>
+        <div class="badge b2"><b>2</b><span>unidades<br>Centro e Boa Vista</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true">
+    <div class="marq">
+      <span>Implantes</span><span>Aparelhos</span><span>Alinhadores</span><span>Clareamento</span><span>Canal</span><span>Próteses</span><span>Odontopediatria</span><span>Harmonização</span><span>Limpeza</span>
+      <span>Implantes</span><span>Aparelhos</span><span>Alinhadores</span><span>Clareamento</span><span>Canal</span><span>Próteses</span><span>Odontopediatria</span><span>Harmonização</span><span>Limpeza</span>
+    </div>
+  </div>
+
+  <section id="tratamentos">
+    <div class="wrap">
+      <span class="eyebrow rv">Tratamentos</span>
+      <h2 class="rv">Do check-up ao <em>sorriso novo.</em></h2>
+      <p class="lead rv">Escolha o que você precisa e fale direto com a unidade mais perto de você. A primeira conversa é pelo WhatsApp, sem compromisso.</p>
+      <div class="grid">
+        <button class="card destaque rv" type="button" data-pick="atendimento de urgência, estou com dor">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg></span>
+          <h3>Está com dor?</h3><p>Atendimento de urgência pra aliviar a dor e resolver a causa, não só o sintoma.</p>
+          <span class="go">Quero atendimento <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="implante dentário">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 4h10l-1 5H8z"/><path d="M9 9v2h6V9M10 11l-.5 3h5l-.5-3M10 14l.5 3h3l.5-3M11 17l1 4 1-4"/></svg></span>
+          <h3>Implantes</h3><p>Recupere o dente que faltava com firmeza e naturalidade, pra voltar a mastigar e sorrir sem esconder.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="aparelho ou alinhadores">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="3" y="8" width="5" height="8" rx="2"/><rect x="9.5" y="8" width="5" height="8" rx="2"/><rect x="16" y="8" width="5" height="8" rx="2"/><path d="M2 12h20"/></svg></span>
+          <h3>Aparelhos e alinhadores</h3><p>Ortodontia pra crianças, jovens e adultos, do aparelho fixo aos alinhadores transparentes.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="clareamento dental">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+          <h3>Clareamento</h3><p>Dentes mais brancos com acompanhamento profissional e segurança pro esmalte.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="tratamento de canal">
+          <span class="ic"><svg aria-hidden="true"><use href="#i-tooth"/></svg></span>
+          <h3>Tratamento de canal</h3><p>Muito mais tranquilo do que você imagina, e a forma de salvar o dente em vez de extrair.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="prótese dentária">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.5 10a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg></span>
+          <h3>Próteses</h3><p>Reabilitação do sorriso com próteses bem adaptadas, pra comer e falar com conforto.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="limpeza e avaliação de rotina">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><path d="m9 10 2 2 4-4"/></svg></span>
+          <h3>Limpeza e prevenção</h3><p>Avaliações periódicas e limpeza pra pegar cedo o que ainda não dói. Prevenir custa menos.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="odontopediatria (dentista para criança)">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14a4 4 0 0 0 7 0"/><circle cx="9" cy="10" r=".8" fill="currentColor"/><circle cx="15" cy="10" r=".8" fill="currentColor"/></svg></span>
+          <h3>Odontopediatria</h3><p>Paciência e carinho com os pequenos, pra criança crescer sem medo de dentista.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+        <button class="card rv" type="button" data-pick="harmonização orofacial">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.6L19 8.3l-3.5 3.4.8 4.9L12 14.3l-4.3 2.3.8-4.9L5 8.3l4.8-.7z"/></svg></span>
+          <h3>Harmonização</h3><p>Equilíbrio entre rosto e sorriso, com naturalidade e foco na sua autoestima.</p>
+          <span class="go">Agendar avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="pics rv">
+        <img src="fotos/fachada.webp" width="540" height="580" loading="lazy" alt="Fachada da Alva Sorrisos na Rua São Benedito, 39">
+        <img class="mini" src="fotos/consultorio.webp" width="640" height="800" loading="lazy" alt="Consultório da Alva Sorrisos">
+      </div>
+      <div>
+        <span class="eyebrow rv">A clínica</span>
+        <h2 class="rv">Uma clínica moderna que vai <em>transformar</em> a sua experiência com o dentista.</h2>
+        <p class="lead rv">Na Alva Sorrisos você faz todos os tratamentos que sempre sonhou, num só lugar, com dentistas especializados em cada área.</p>
+        <ul class="pilares">
+          <li class="rv"><svg aria-hidden="true"><use href="#i-heart"/></svg><div><b>Atendimento humanizado</b><span>Você é recebido pelo nome, ouvido com calma e entende cada etapa do tratamento.</span></div></li>
+          <li class="rv"><svg aria-hidden="true"><use href="#i-chip"/></svg><div><b>Tecnologia moderna</b><span>Consultórios equipados pra diagnósticos precisos e procedimentos mais confortáveis.</span></div></li>
+          <li class="rv"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><b>Saúde, bem-estar e autoestima</b><span>Cuidamos do sorriso pensando na sua saúde como um todo.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="nums">
+        <div class="num rv"><b>4,6★</b><span>nota no Google</span></div>
+        <div class="num rv"><b>377</b><span>avaliações de pacientes</span></div>
+        <div class="num rv"><b>2</b><span>unidades em Uberaba</span></div>
+        <div class="num rv"><b>9</b><span>tratamentos num só lugar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="avals" id="avaliacoes">
+    <div class="wrap">
+      <span class="eyebrow rv">Avaliações</span>
+      <h2 class="rv">Quem passa pela Alva <em>recomenda.</em></h2>
+      <div class="score rv">
+        <span class="big">4,6</span>
+        <div><span class="stars" aria-label="4,6 de 5 estrelas">★★★★★</span><small>377 avaliações no Google</small></div>
+      </div>
+      <div class="revs">
+        <figure class="rev rv"><span class="stars" aria-hidden="true">★★★★★</span><p>“Profissionais qualificados, recepção nota 10, e a gerente um amor de pessoa.”</p><figcaption class="who"><i aria-hidden="true">J</i><div><b>Josimar G.</b><small>Avaliação no Google</small></div></figcaption></figure>
+        <figure class="rev rv"><span class="stars" aria-hidden="true">★★★★★</span><p>“Ótimas recepcionistas e super educadas Thaina e Wisllayne, um ótimo ambiente.”</p><figcaption class="who"><i aria-hidden="true">M</i><div><b>Maria Eduarda V.</b><small>Avaliação no Google</small></div></figcaption></figure>
+        <figure class="rev rv"><span class="stars" aria-hidden="true">★★★★★</span><p>“Boa tarde o atendimento da Tainá está parabéns, atenciosa com as pessoas.”</p><figcaption class="who"><i aria-hidden="true">P</i><div><b>Paciente Alva</b><small>Avaliação no Google</small></div></figcaption></figure>
+      </div>
+      <div class="revs-cta rv">
+        <a class="gbtn" href="https://www.google.com/maps/search/?api=1&query=Alva+Sorrisos+R.+S%C3%A3o+Benedito+39+Uberaba" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-google"/></svg>Ver todas no Google</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Alva+Sorrisos+R.+S%C3%A3o+Benedito+39+Uberaba" target="_blank" rel="noopener">Já é paciente? Deixe sua avaliação</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="wrap">
+      <span class="eyebrow rv">No Instagram</span>
+      <h2 class="rv">Conheça a equipe <em>por dentro.</em></h2>
+      <div class="reels rv">
+        <a class="reel" href="https://www.instagram.com/reel/DdcPpXUIA6l/" target="_blank" rel="noopener" aria-label="Ver vídeo da Alva Sorrisos no Instagram"><img src="fotos/reel-08.webp" width="540" height="960" loading="lazy" alt=""><span class="play"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span></span></a>
+        <a class="reel" href="https://www.instagram.com/reel/DeASvKCAFBf/" target="_blank" rel="noopener" aria-label="Ver vídeo da Alva Sorrisos no Instagram"><img src="fotos/reel-04.webp" width="540" height="960" loading="lazy" alt=""><span class="play"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span></span></a>
+        <a class="reel" href="https://www.instagram.com/reel/DbqVNtcuKpg/" target="_blank" rel="noopener" aria-label="Ver vídeo da Alva Sorrisos no Instagram"><img src="fotos/reel-27.webp" width="540" height="960" loading="lazy" alt=""><span class="play"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span></span></a>
+        <a class="reel" href="https://www.instagram.com/reel/Dan-x33KarD/" target="_blank" rel="noopener" aria-label="Ver vídeo da Alva Sorrisos no Instagram"><img src="fotos/reel-37.webp" width="540" height="960" loading="lazy" alt=""><span class="play"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span></span></a>
+      </div>
+      <a class="ig-btn rv" href="https://www.instagram.com/alvasorrisos/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Seguir @alvasorrisos</a>
+    </div>
+  </section>
+
+  <section id="unidades" style="background:var(--bg2)">
+    <div class="wrap">
+      <span class="eyebrow rv">Unidades</span>
+      <h2 class="rv">Duas unidades, <em>perto de você.</em></h2>
+      <div class="unis">
+        <article class="uni rv">
+          <div class="map"><iframe title="Mapa da unidade Centro" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.%20S%C3%A3o%20Benedito%2C%2039%2C%20Uberaba%20-%20MG&z=16&output=embed"></iframe></div>
+          <div class="bd">
+            <span class="tag">Unidade Centro</span>
+            <h3>R. São Benedito, 39</h3>
+            <div class="row"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Centro, Uberaba, MG · 38022-100</span></div>
+            <div class="row"><svg aria-hidden="true"><use href="#i-tel"/></svg><span><a href="tel:+553433214001">(34) 3321-4001</a> · <a href="tel:+553433214002">(34) 3321-4002</a></span></div>
+            <div class="acts">
+              <a class="btn btn-wa" data-u="centro" href="https://wa.me/5534991524002" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+              <a class="btn btn-or" href="https://agenda.link/os/438192" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>Agendar online</a>
+              <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=R.+S%C3%A3o+Benedito,+39,+Centro,+Uberaba+-+MG" target="_blank" rel="noopener">Como chegar</a>
+            </div>
+            <p class="rt">Responsável técnica: Dra. Renata F. R. Menezes · CRO-MG 57107 · EPAO 15527</p>
+          </div>
+        </article>
+        <article class="uni rv">
+          <div class="map"><iframe title="Mapa da unidade Boa Vista" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20Elias%20Cruvinel%2C%20903%2C%20Boa%20Vista%2C%20Uberaba%20-%20MG&z=16&output=embed"></iframe></div>
+          <div class="bd">
+            <span class="tag">Unidade Boa Vista</span>
+            <h3>Av. Elias Cruvinel, 903</h3>
+            <div class="row"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Boa Vista, Uberaba, MG</span></div>
+            <div class="row"><svg aria-hidden="true"><use href="#i-tel"/></svg><span><a href="tel:+553433155312">(34) 3315-5312</a></span></div>
+            <div class="acts">
+              <a class="btn btn-wa" data-u="bv" href="https://wa.me/5534998986452" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+              <a class="btn btn-or" href="https://agenda.link/os/656573" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>Agendar online</a>
+              <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Av.+Elias+Cruvinel,+903,+Boa+Vista,+Uberaba+-+MG" target="_blank" rel="noopener">Como chegar</a>
+            </div>
+            <p class="rt">Responsável técnica: Dra. Luana A. Barreto · CRO-MG 44478 · EPAO 15630</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <span class="eyebrow rv">Seu sorriso não precisa esperar</span>
+      <h2 class="rv">O melhor momento pra cuidar do sorriso é <em>agora.</em></h2>
+      <p class="lead rv">Problema no dente não melhora sozinho, e quanto antes você vem, mais simples e barato fica o tratamento.</p>
+      <div class="cta-row rv">
+        <button class="btn btn-wa" type="button" data-pick="avaliação"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</button>
+        <button class="btn btn-ghost" type="button" data-online><svg aria-hidden="true"><use href="#i-cal"/></svg>Ver horários livres</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="fotos/logo.png" width="440" height="175" alt="Alva Sorrisos" loading="lazy">
+    <p>Alva Sorrisos Clínica Odontológica · Uberaba, MG</p>
+    <p>© 2026 Alva Sorrisos. Todos os direitos reservados. · Desenvolvido por <a href="https://zebubit.com.br" target="_blank" rel="noopener">Zebubit Assessoria</a></p>
+  </div>
+</footer>
+
+<button class="fab" type="button" data-pick="avaliação" aria-label="Agendar pelo WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></button>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+  <div class="box">
+    <h3 id="sh-t">Qual unidade fica melhor pra você?</h3>
+    <p id="sh-p">A gente te responde pelo WhatsApp</p>
+    <div class="opts">
+      <a class="opt" id="sh-c" href="#" target="_blank" rel="noopener">Centro<small>R. São Benedito, 39</small></a>
+      <a class="opt" id="sh-b" href="#" target="_blank" rel="noopener">Boa Vista<small>Av. Elias Cruvinel, 903</small></a>
+    </div>
+    <button class="x" type="button" id="sh-x">Fechar</button>
+  </div>
+</div>
+
+<script>
+// WhatsApp e agenda online de cada unidade
+const WA={centro:'5534991524002',bv:'5534998986452'};
+const AG={centro:'https://agenda.link/os/438192',bv:'https://agenda.link/os/656573'};
+const wa=(u,t)=>'https://wa.me/'+WA[u]+'?text='+encodeURIComponent('Olá! Vim pelo site da Alva Sorrisos e '+t);
+document.querySelectorAll('[data-u]').forEach(a=>{a.href=wa(a.dataset.u,'quero agendar uma avaliação.')});
+
+// janela de escolha da unidade
+const sh=document.getElementById('sheet'),c=document.getElementById('sh-c'),b=document.getElementById('sh-b'),p=document.getElementById('sh-p');
+let antes=null;
+function abrir(online,trat,el){
+  antes=el;
+  sh.classList.toggle('online',online);
+  if(online){c.href=AG.centro;b.href=AG.bv;p.textContent='Escolha um horário livre na agenda online'}
+  else{const t='quero agendar '+(trat==='avaliação'?'uma avaliação.':'uma avaliação para '+trat+'.');c.href=wa('centro',t);b.href=wa('bv',t);p.textContent='A gente te responde pelo WhatsApp'}
+  sh.classList.add('open');c.focus();
+}
+const fechar=()=>{sh.classList.remove('open');if(antes)antes.focus()};
+document.querySelectorAll('[data-pick]').forEach(el=>el.addEventListener('click',()=>abrir(false,el.dataset.pick,el)));
+document.querySelectorAll('[data-online]').forEach(el=>el.addEventListener('click',()=>abrir(true,null,el)));
+document.getElementById('sh-x').addEventListener('click',fechar);
+sh.addEventListener('click',e=>{if(e.target===sh)fechar()});
+[c,b].forEach(a=>a.addEventListener('click',()=>setTimeout(()=>sh.classList.remove('open'),300)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sh.classList.contains('open'))fechar()});
+
+// nav sólida ao rolar
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>30);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// aparecer ao rolar
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// leve parallax na foto do topo
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const px=document.getElementById('px');
+  addEventListener('scroll',()=>{const y=Math.min(scrollY,700);px.style.transform='translateY('+(y*.06)+'px) scale(1.06)'},{passive:true});
+}
+</script>
+</body>
+</html>
